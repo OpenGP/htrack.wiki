@@ -5,6 +5,7 @@
 * [CUDA 7+](https://developer.nvidia.com/cuda-downloads) with codistributed drivers, CUDA-capable GPU
 * OpenGL: NVIDIA drivers (see CUDA), or _apt-get install libgl1-mesa-glx libglu1-mesa-dev_
 * GLEW: _apt-get install libglew-dev_
+* GLM: _apt-get install libglm-dev_
 * [OpenCV 2.9+](http://opencv.org/)
 * [OpenCV extra modules](https://github.com/Itseez/opencv_contrib)
 * [Qt 5.3+](http://www.qt.io/download/)
