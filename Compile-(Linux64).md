@@ -6,8 +6,7 @@
 * OpenGL: NVIDIA drivers (see CUDA), or _apt-get install libgl1-mesa-glx libglu1-mesa-dev_
 * GLEW: _apt-get install libglew-dev_
 * GLM: _apt-get install libglm-dev_
-* [OpenCV 2.9+](http://opencv.org/)
-* [OpenCV extra modules](https://github.com/Itseez/opencv_contrib)
+* [OpenCV 2.4](http://opencv.org/)
 * [Qt 5.3+](http://www.qt.io/download/)
 * [Eigen3](http://eigen.tuxfamily.org/)
 * [AntTweakBar](http://anttweakbar.sourceforge.net), install in preferred location, then _export ANTTWEAKBAR_ROOT=\<install path containing lib/ and include/ directories\>_
