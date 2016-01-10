@@ -8,7 +8,7 @@
 * GLM: _apt-get install libglm-dev_
 * [OpenCV 2.4](http://opencv.org/)
 * [Qt 5.3+](http://www.qt.io/download/)
-* [Eigen3](http://eigen.tuxfamily.org/): ```sudo apt-get install libeigen3-dev'''
+* [Eigen3](http://eigen.tuxfamily.org/): ```sudo apt-get install libeigen3-dev```
 * [AntTweakBar](http://anttweakbar.sourceforge.net), install in preferred location, then _export ANTTWEAKBAR_ROOT=\<install path containing lib/ and include/ directories\>_
 
 # Sensor drivers
